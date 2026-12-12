@@ -7,8 +7,9 @@ function makeid(l) {
 			Math.floor(
 				Math.random().char_list.length
 			)
-		return res;
+		
 	}
+	return res;
 }
 
 // Do not change the code below.
